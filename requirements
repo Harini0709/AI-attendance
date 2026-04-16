@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+opencv-python-headless
+pymupdf
+numpy
+pandas
+pytesseract
+insightface
+onnxruntime
+openpyxl
+pydantic
